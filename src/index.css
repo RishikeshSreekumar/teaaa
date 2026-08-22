@@ -1,0 +1,122 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-paper: #f7f3ea;
+  --color-paper-2: #efe8d9;
+  --color-ink: #2b1f16;
+  --color-ink-soft: #5c4a3a;
+  --color-line: #ded2bd;
+
+  --color-tea-black: #4a2c1a;
+  --color-tea-green: #6f9a3f;
+  --color-tea-white: #b8ac86;
+  --color-tea-oolong: #b6702e;
+  --color-tea-puerh: #6a4030;
+  --color-tea-yellow: #c9a227;
+  --color-tea-herbal: #a8443c;
+
+  /* Fallbacks; the live values are the theme-aware --cat-* tokens below. */
+
+  --font-display: 'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, serif;
+  --font-sans: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+}
+
+@layer base {
+  /* Light only, on purpose: this is a paper-and-ink reference, and the leaf
+     photographs sit better on warm white than on a dark ground. Forcing the
+     scheme also stops form controls rendering dark on dark-mode machines. */
+  :root {
+    color-scheme: light;
+    --bg: var(--color-paper);
+    --bg-2: var(--color-paper-2);
+    --fg: var(--color-ink);
+    --fg-soft: var(--color-ink-soft);
+    --line: var(--color-line);
+    --card: #fffdf8;
+
+    /* Category accents — chips, pins, meters and photo placeholders. */
+    --cat-green: #5f8a33;
+    --cat-white: #8f8256;
+    --cat-yellow: #a8841a;
+    --cat-oolong: #a35f22;
+    --cat-black: #4a2c1a;
+    --cat-puerh: #6a4030;
+    --cat-herbal: #97382f;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--bg);
+    color: var(--fg);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-display);
+    letter-spacing: -0.01em;
+  }
+
+  ::selection {
+    background: var(--color-tea-green);
+    color: #fff;
+  }
+}
+
+@utility surface {
+  background-color: var(--card);
+  border: 1px solid var(--line);
+}
+
+@utility muted {
+  color: var(--fg-soft);
+}
+
+/* Steam animation on the wordmark cup */
+@keyframes steam {
+  0% {
+    opacity: 0;
+    transform: translateY(2px) scaleX(0.9);
+  }
+  40% {
+    opacity: 0.75;
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-9px) scaleX(1.25);
+  }
+}
+
+.steam-puff {
+  animation: steam 3.4s ease-in-out infinite;
+}
+
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.fade-up {
+  animation: fade-up 0.35s ease-out both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .steam-puff,
+  .fade-up {
+    animation: none;
+  }
+  html {
+    scroll-behavior: auto;
+  }
+}

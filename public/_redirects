@@ -1,0 +1,3 @@
+# Client-side routing: every unknown path serves the app shell, which then
+# resolves the route. Without this, a hard reload of /tea/matcha 404s.
+/*  /index.html  200

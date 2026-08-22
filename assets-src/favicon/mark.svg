@@ -1,0 +1,19 @@
+<!--
+  Source of truth for every favicon in public/. It is the header lockup's cup
+  (src/components/Header.jsx) redrawn for small sizes: fewer strokes, each one
+  fat enough to survive a 16 px render, and literal hex instead of the --color-*
+  tokens, because a favicon is fetched outside the page and never sees its CSS.
+
+  Run `npm run favicons` after editing.
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <g fill="none" stroke-linecap="round">
+    <path d="M24 21c0-5 5-5.5 5-10.5M37 21c0-5 5-5.5 5-10.5"
+          stroke="#5f8a33" stroke-width="4.2" />
+    <path d="M45 31h3.5a7.5 7.5 0 0 1 0 15H45"
+          stroke="#a35f22" stroke-width="4.4" />
+    <path d="M14 27h31v10c0 8.6-6.9 15.5-15.5 15.5S14 45.6 14 37V27Z"
+          fill="#a35f22" />
+    <path d="M11 58h37" stroke="#2b1f16" stroke-width="4" opacity="0.55" />
+  </g>
+</svg>

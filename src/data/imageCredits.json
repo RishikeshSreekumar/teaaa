@@ -1,0 +1,677 @@
+{
+  "bancha": {
+    "file": "images/bancha.jpg",
+    "title": "File:Shizuoka bancha - second infusion.jpg",
+    "artist": "Difference engine",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Shizuoka_bancha_-_second_infusion.jpg",
+    "webp": [
+      600,
+      1200
+    ],
+    "jpg": [
+      600
+    ]
+  },
+  "biluochun": {
+    "file": "images/biluochun.jpg",
+    "title": "File:Bihuochun green tea.JPG",
+    "artist": "Gisling",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Bihuochun_green_tea.JPG",
+    "webp": [
+      600,
+      1200
+    ],
+    "jpg": [
+      600
+    ]
+  },
+  "gyokuro": {
+    "file": "images/gyokuro.jpg",
+    "title": "File:Gyokuro-after-steeping.jpg",
+    "artist": "Washing Machine",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Gyokuro-after-steeping.jpg",
+    "webp": [
+      600,
+      1200
+    ],
+    "jpg": [
+      600
+    ]
+  },
+  "korean-nokcha": {
+    "file": "images/korean-nokcha.jpg",
+    "title": "File:Boseong Green Tea Field South Korea Travel Photography (253061695).jpeg",
+    "artist": "Giuseppe Milo",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Boseong_Green_Tea_Field_South_Korea_Travel_Photography_(253061695).jpeg",
+    "webp": [
+      600,
+      1200
+    ],
+    "jpg": [
+      600
+    ]
+  },
+  "lapsang-souchong": {
+    "file": "images/lapsang-souchong.jpg",
+    "title": "File:Tekoe - Lapsang Souchong tea - WikiTea.jpg",
+    "artist": "Ash Crow",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Tekoe_-_Lapsang_Souchong_tea_-_WikiTea.jpg",
+    "webp": [
+      600,
+      1200
+    ],
+    "jpg": [
+      600
+    ]
+  },
+  "nilgiri": {
+    "file": "images/nilgiri.jpg",
+    "title": "File:Vegetables Tea Fields Nilgiris Nov25 A7CR 09820-4 HDR1.jpg",
+    "artist": "This Photo was taken by Timothy A. Gonsalves. Feel free to use my photos, but please mention me as the author. I would much appreciate if you send me an email tagooty@yahoo.com or write on my talk page, for my information. Please contact me before commercial use. Please do not upload an edited image here without consulting me. I would like to make corrections only at my own source to ensure that the changes improve the image and are preserved.Otherwise you may upload an edited image with a new name. Please use one of the templates derivative or extract.",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Vegetables_Tea_Fields_Nilgiris_Nov25_A7CR_09820-4_HDR1.jpg",
+    "webp": [
+      600,
+      1200
+    ],
+    "jpg": [
+      600
+    ]
+  },
+  "genmaicha": {
+    "file": "images/genmaicha.jpg",
+    "title": "File:Genmaicha.JPG",
+    "artist": "No machine-readable author provided. Kyd assumed (based on copyright claims).",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Genmaicha.JPG",
+    "webp": [
+      600,
+      1200
+    ],
+    "jpg": [
+      600
+    ]
+  },
+  "gunpowder": {
+    "file": "images/gunpowder.jpg",
+    "title": "File:Grüner Tee Gunpowder.jpg",
+    "artist": "soultea.de/André Helbig",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Gr%C3%BCner_Tee_Gunpowder.jpg",
+    "webp": [
+      600,
+      1200
+    ],
+    "jpg": [
+      600
+    ]
+  },
+  "hojicha": {
+    "file": "images/hojicha.jpg",
+    "title": "File:Houjicha.jpg",
+    "artist": "FCartegnie",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Houjicha.jpg",
+    "webp": [
+      600,
+      1200
+    ],
+    "jpg": [
+      600
+    ]
+  },
+  "huangshan-maofeng": {
+    "file": "images/huangshan-maofeng.jpg",
+    "title": "File:Maofeng (medium grade, spring 2007).jpg",
+    "artist": "Verylikerice",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Maofeng_(medium_grade,_spring_2007).jpg",
+    "webp": [
+      600,
+      1200
+    ],
+    "jpg": [
+      600
+    ]
+  },
+  "kabusecha": {
+    "file": "images/kabusecha.jpg",
+    "title": "File:Green tea kabuse-cha.jpg",
+    "artist": "Shizuha",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Green_tea_kabuse-cha.jpg",
+    "webp": [
+      600,
+      1200
+    ],
+    "jpg": [
+      600
+    ]
+  },
+  "liuan-guapian": {
+    "file": "images/liuan-guapian.jpg",
+    "title": "File:Lu'an Melon Seed tea.jpg",
+    "artist": "PanShiBo",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Lu%27an_Melon_Seed_tea.jpg",
+    "webp": [
+      600,
+      1200
+    ],
+    "jpg": [
+      600
+    ]
+  },
+  "longjing": {
+    "file": "images/longjing.jpg",
+    "title": "File:Longjing tea.jpg",
+    "artist": "Difference engine",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Longjing_tea.jpg",
+    "webp": [
+      600,
+      1200
+    ],
+    "jpg": [
+      600
+    ]
+  },
+  "matcha": {
+    "file": "images/matcha.jpg",
+    "title": "File:Matcha Scoop.jpg",
+    "artist": "Evanhoever",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Matcha_Scoop.jpg",
+    "webp": [
+      600,
+      1200
+    ],
+    "jpg": [
+      600
+    ]
+  },
+  "moroccan-mint": {
+    "file": "images/moroccan-mint.jpg",
+    "title": "File:Moroccan Mint Tea with Dates at Zawiya Perspective.jpg",
+    "artist": "Aharoon12",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Moroccan_Mint_Tea_with_Dates_at_Zawiya_Perspective.jpg",
+    "webp": [
+      600,
+      1200
+    ],
+    "jpg": [
+      600
+    ]
+  },
+  "sencha": {
+    "file": "images/sencha.jpg",
+    "title": "File:2017 Kagoshima sencha.jpg",
+    "artist": "Difference engine",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:2017_Kagoshima_sencha.jpg",
+    "webp": [
+      600,
+      1200
+    ],
+    "jpg": [
+      600
+    ]
+  },
+  "bai-hao-yinzhen": {
+    "file": "images/bai-hao-yinzhen.jpg",
+    "title": "File:2010 FirstFlush Yunnan Baihao Yinzhen.jpg",
+    "artist": "Kaminix",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:2010_FirstFlush_Yunnan_Baihao_Yinzhen.jpg",
+    "webp": [
+      600,
+      1200
+    ],
+    "jpg": [
+      600
+    ]
+  },
+  "bai-mudan": {
+    "file": "images/bai-mudan.jpg",
+    "title": "File:Baimudan.JPG",
+    "artist": "Badagnani (talk)",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Baimudan.JPG",
+    "webp": [
+      600,
+      1200
+    ],
+    "jpg": [
+      600
+    ]
+  },
+  "darjeeling-white": {
+    "file": "images/darjeeling-white.jpg",
+    "title": "File:Happy Valley Tea Estate, Darjeeling, India.jpg",
+    "artist": "Mr. Debapriya Hore",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Happy_Valley_Tea_Estate,_Darjeeling,_India.jpg",
+    "webp": [
+      600,
+      1200
+    ],
+    "jpg": [
+      600
+    ]
+  },
+  "gong-mei": {
+    "file": "images/gong-mei.jpg",
+    "title": "File:Bai Hao Yin Zhen tea leaf (Fuding).jpg",
+    "artist": "User Iateasquirrel on en.wikipedia",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Bai_Hao_Yin_Zhen_tea_leaf_(Fuding).jpg",
+    "webp": [
+      600,
+      1200
+    ],
+    "jpg": [
+      600
+    ]
+  },
+  "shou-mei": {
+    "file": "images/shou-mei.jpg",
+    "title": "File:Shou Mei tea.JPG",
+    "artist": "User:Matros",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Shou_Mei_tea.JPG",
+    "webp": [
+      600,
+      1200
+    ],
+    "jpg": [
+      600
+    ]
+  },
+  "junshan-yinzhen": {
+    "file": "images/junshan-yinzhen.jpg",
+    "title": "File:Yinzhen.jpg",
+    "artist": "Unknown",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Yinzhen.jpg",
+    "webp": [
+      600,
+      1200
+    ],
+    "jpg": [
+      600
+    ]
+  },
+  "mengding-huangya": {
+    "file": "images/mengding-huangya.jpg",
+    "title": "File:Yellow tea.jpg",
+    "artist": "sanaminha",
+    "license": "CC BY 2.0 kr",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/kr/deed.en",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Yellow_tea.jpg",
+    "webp": [
+      600,
+      1200
+    ],
+    "jpg": [
+      600
+    ]
+  },
+  "da-hong-pao": {
+    "file": "images/da-hong-pao.jpg",
+    "title": "File:Da Hong Pao Oolong tea leaf.jpg",
+    "artist": "Iateasquirrel at English Wikipedia",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Da_Hong_Pao_Oolong_tea_leaf.jpg",
+    "webp": [
+      600,
+      1200
+    ],
+    "jpg": [
+      600
+    ]
+  },
+  "dong-ding": {
+    "file": "images/dong-ding.jpg",
+    "title": "File:Dong Ding tea.jpg",
+    "artist": "Waliy sherpa",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Dong_Ding_tea.jpg",
+    "webp": [
+      600,
+      1200
+    ],
+    "jpg": [
+      600
+    ]
+  },
+  "jin-xuan": {
+    "file": "images/jin-xuan.jpg",
+    "title": "File:Jin Xuan oolong tea.jpg",
+    "artist": "Difference engine",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Jin_Xuan_oolong_tea.jpg",
+    "webp": [
+      600,
+      1200
+    ],
+    "jpg": [
+      600
+    ]
+  },
+  "oriental-beauty": {
+    "file": "images/oriental-beauty.jpg",
+    "title": "File:Oolong tea leaf.jpg",
+    "artist": "Suguri F（すぐり）",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Oolong_tea_leaf.jpg",
+    "webp": [
+      600,
+      1200
+    ],
+    "jpg": [
+      600
+    ]
+  },
+  "phoenix-dancong": {
+    "file": "images/phoenix-dancong.jpg",
+    "title": "File:Duck shit aroma tea 1.jpg",
+    "artist": "Mx. Granger",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Duck_shit_aroma_tea_1.jpg",
+    "webp": [
+      600,
+      1200
+    ],
+    "jpg": [
+      600
+    ]
+  },
+  "rou-gui": {
+    "file": "images/rou-gui.jpg",
+    "title": "File:Rou Gui (Traditional) Oolong tea leaf.jpg",
+    "artist": "Unknown",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Rou_Gui_(Traditional)_Oolong_tea_leaf.jpg",
+    "webp": [
+      600,
+      1200
+    ],
+    "jpg": [
+      600
+    ]
+  },
+  "tieguanyin": {
+    "file": "images/tieguanyin.jpg",
+    "title": "File:Tieguanyin2.jpg",
+    "artist": "Quelcrime",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Tieguanyin2.jpg",
+    "webp": [
+      600,
+      1200
+    ],
+    "jpg": [
+      600
+    ]
+  },
+  "assam": {
+    "file": "images/assam.jpg",
+    "title": "File:Assam-Tee SFTGFOP1.jpg",
+    "artist": "soultea.de/André Helbig",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Assam-Tee_SFTGFOP1.jpg",
+    "webp": [
+      600,
+      1200
+    ],
+    "jpg": [
+      600
+    ]
+  },
+  "ceylon-uva": {
+    "file": "images/ceylon-uva.jpg",
+    "title": "File:Tea plantation Haputale.jpg",
+    "artist": "Adbar",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Tea_plantation_Haputale.jpg",
+    "webp": [
+      600,
+      1200
+    ],
+    "jpg": [
+      600
+    ]
+  },
+  "darjeeling-second-flush": {
+    "file": "images/darjeeling-second-flush.jpg",
+    "title": "File:Darjeeling, India, Darjeeling tea in variety, Black tea.jpg",
+    "artist": "Vyacheslav Argenberg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Darjeeling,_India,_Darjeeling_tea_in_variety,_Black_tea.jpg",
+    "webp": [
+      600,
+      1200
+    ],
+    "jpg": [
+      600
+    ]
+  },
+  "dianhong": {
+    "file": "images/dianhong.jpg",
+    "title": "File:GoldenDianHong.jpg",
+    "artist": "Sjschen",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:GoldenDianHong.jpg",
+    "webp": [
+      600,
+      1200
+    ],
+    "jpg": [
+      600
+    ]
+  },
+  "earl-grey": {
+    "file": "images/earl-grey.jpg",
+    "title": "File:Frisch aufgebrühter EarlGrey Tee.jpg",
+    "artist": "soultea.de/André Helbig",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Frisch_aufgebr%C3%BChter_EarlGrey_Tee.jpg",
+    "webp": [
+      600,
+      1200
+    ],
+    "jpg": [
+      600
+    ]
+  },
+  "keemun": {
+    "file": "images/keemun.jpg",
+    "title": "File:Keemun FTGFOP (1).JPG",
+    "artist": "Whiteness",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Keemun_FTGFOP_(1).JPG",
+    "webp": [
+      600,
+      1200
+    ],
+    "jpg": [
+      600
+    ]
+  },
+  "kenyan-ctc": {
+    "file": "images/kenyan-ctc.jpg",
+    "title": "File:Tea carpet plantation of Kericho highlands, in Kenya.jpg",
+    "artist": "Carter.Maina",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Tea_carpet_plantation_of_Kericho_highlands,_in_Kenya.jpg",
+    "webp": [
+      600,
+      1200
+    ],
+    "jpg": [
+      600
+    ]
+  },
+  "fu-zhuan": {
+    "file": "images/fu-zhuan.jpg",
+    "title": "File:Zhuan cha.jpg",
+    "artist": "Jason Fasi",
+    "license": "CC BY 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Zhuan_cha.jpg",
+    "webp": [
+      600,
+      1200
+    ],
+    "jpg": [
+      600
+    ]
+  },
+  "liu-bao": {
+    "file": "images/liu-bao.jpg",
+    "title": "File:Golden melon.jpg",
+    "artist": "Jason Fasi",
+    "license": "CC BY 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Golden_melon.jpg",
+    "webp": [
+      600,
+      1200
+    ],
+    "jpg": [
+      600
+    ]
+  },
+  "sheng-puerh": {
+    "file": "images/sheng-puerh.jpg",
+    "title": "File:Raw Pu erh.jpg",
+    "artist": "Qirille",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Raw_Pu_erh.jpg",
+    "webp": [
+      600,
+      1200
+    ],
+    "jpg": [
+      600
+    ]
+  },
+  "shu-puerh": {
+    "file": "images/shu-puerh.jpg",
+    "title": "File:\"Da Yi Gong Tuo\" Pu-erh shou cha, 2010.jpg",
+    "artist": "Copypaiste",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:%22Da_Yi_Gong_Tuo%22_Pu-erh_shou_cha,_2010.jpg",
+    "webp": [
+      600,
+      1200
+    ],
+    "jpg": [
+      600
+    ]
+  },
+  "chamomile": {
+    "file": "images/chamomile.jpg",
+    "title": "File:Kamomillasaunio (Matricaria recutita).JPG",
+    "artist": "kallerna",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Kamomillasaunio_(Matricaria_recutita).JPG",
+    "webp": [
+      600,
+      1200
+    ],
+    "jpg": [
+      600
+    ]
+  },
+  "hibiscus": {
+    "file": "images/hibiscus.jpg",
+    "title": "File:Hibiscus tea.jpg",
+    "artist": "Emna Mizouni",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Hibiscus_tea.jpg",
+    "webp": [
+      600,
+      1200
+    ],
+    "jpg": [
+      600
+    ]
+  },
+  "peppermint": {
+    "file": "images/peppermint.jpg",
+    "title": "File:Peppermint tea 2.jpg",
+    "artist": "congerdesign",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Peppermint_tea_2.jpg",
+    "webp": [
+      600,
+      1200
+    ],
+    "jpg": [
+      600
+    ]
+  },
+  "rooibos": {
+    "file": "images/rooibos.jpg",
+    "title": "File:Rooibos geschnitten.jpg",
+    "artist": "soultea.de/André Helbig",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Rooibos_geschnitten.jpg",
+    "webp": [
+      600,
+      1200
+    ],
+    "jpg": [
+      600
+    ]
+  }
+}
